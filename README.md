@@ -1,76 +1,82 @@
 
 ```
-symplyn-v2-updated
-├─ .env
-├─ .env.example
-├─ .oxlintrc.json
-├─ components.json
+symplyn new
+├─ app.config.ts
+├─ APPLY-GUIDE.txt
+├─ CURTAIN_DEADLOCK_FIX_REPORT.md
 ├─ index.html
+├─ INTRO_PREVIEW_GUIDE.md
 ├─ package-lock.json
 ├─ package.json
 ├─ public
-│  ├─ assets
-│  │  └─ favicon.png
-│  ├─ googlea7ba266da9f45ffc.html
+│  ├─ .well-known
+│  │  └─ security.txt
+│  ├─ apple-touch-icon.png
+│  ├─ favicon-16.png
+│  ├─ favicon-192.png
+│  ├─ favicon-32.png
+│  ├─ favicon-512.png
+│  ├─ favicon.ico
+│  ├─ favicon.png
+│  ├─ logo-128.png
+│  ├─ manus-routes.json
+│  ├─ offline-retry.js
+│  ├─ offline.html
 │  ├─ robots.txt
-│  └─ sitemap.xml
+│  ├─ site.webmanifest
+│  ├─ sitemap.xml
+│  ├─ social
+│  │  ├─ home.jpg
+│  │  ├─ service-ai-powered-solutions.jpg
+│  │  ├─ service-erp-crm-software.jpg
+│  │  ├─ service-graphic-design-and-branding.jpg
+│  │  ├─ service-landing-pages-and-ecommerce.jpg
+│  │  ├─ service-mobile-app-development.jpg
+│  │  ├─ service-ui-ux-design.jpg
+│  │  ├─ service-web-apps-and-admin-panels.jpg
+│  │  ├─ service-website-development.jpg
+│  │  └─ service-website-maintenance-and-scaling.jpg
+│  ├─ sw.js
+│  ├─ work
+│  │  ├─ ice-cream-mix-live.webp
+│  │  ├─ o3-greentech-live.webp
+│  │  └─ supermedia-live.webp
+│  └─ _headers
 ├─ README.md
+├─ ROUND6_PERFORMANCE_REPORT.md
+├─ scripts
+│  ├─ crawl-static-output.mjs
+│  ├─ prerender.mjs
+│  └─ test-project.mjs
+├─ SITEWIDE_REVEAL_GUIDE.md
 ├─ src
 │  ├─ App.tsx
+│  ├─ AppShared.tsx
 │  ├─ components
-│  │  ├─ layout
-│  │  │  ├─ CustomCursor.tsx
-│  │  │  ├─ Footer.tsx
-│  │  │  ├─ Navbar.tsx
-│  │  │  └─ Preloader.tsx
-│  │  ├─ sections
-│  │  │  ├─ About.tsx
-│  │  │  ├─ Contact.tsx
-│  │  │  ├─ CTA.tsx
-│  │  │  ├─ FAQ.tsx
-│  │  │  ├─ Hero.tsx
-│  │  │  ├─ Portfolio.tsx
-│  │  │  ├─ Process.tsx
-│  │  │  ├─ Services.tsx
-│  │  │  └─ WhySymplyn.tsx
-│  │  └─ ui
-│  │     ├─ AnimatedDock.tsx
-│  │     ├─ BlobCursor.css
-│  │     ├─ BlobCursor.tsx
-│  │     ├─ BrandIcons.tsx
-│  │     ├─ CustomSelect.tsx
-│  │     ├─ FaultyTerminal.css
-│  │     ├─ FaultyTerminal.tsx
-│  │     └─ Reveal.tsx
-│  ├─ extended-sections.css
-│  ├─ hooks
-│  │  ├─ useHeroReveal.ts
-│  │  ├─ useOfflineRedirect.ts
-│  │  ├─ usePreloader.ts
-│  │  ├─ useScrollReveal.ts
-│  │  └─ useSectionNav.ts
-│  ├─ index.css
-│  ├─ legacy-sections.css
+│  │  ├─ motion
+│  │  │  └─ FullMotionGrid.tsx
+│  │  └─ scene
+│  │     ├─ ChromeOrbit.tsx
+│  │     ├─ OrbitLite.tsx
+│  │     ├─ OrbitSystem.tsx
+│  │     └─ WhyUsObject.tsx
+│  ├─ data
+│  │  ├─ seo.ts
+│  │  ├─ service-content.ts
+│  │  └─ site.ts
 │  ├─ lib
-│  │  └─ content.ts
+│  │  ├─ animation.ts
+│  │  ├─ capabilities.ts
+│  │  ├─ reveal.ts
+│  │  └─ validation.ts
 │  ├─ main.tsx
-│  ├─ pages
-│  │  ├─ Home.tsx
-│  │  ├─ legal
-│  │  │  ├─ CookiePolicy.tsx
-│  │  │  ├─ Disclaimer.tsx
-│  │  │  ├─ LegalLayout.tsx
-│  │  │  ├─ PrivacyPolicy.tsx
-│  │  │  ├─ RefundPolicy.tsx
-│  │  │  └─ Terms.tsx
-│  │  ├─ NotFound.tsx
-│  │  ├─ Offline.tsx
-│  │  └─ Services.tsx
-│  ├─ pages.css
+│  ├─ pages.tsx
+│  ├─ polish.css
+│  ├─ styles.css
 │  └─ vite-env.d.ts
-├─ tsconfig.app.json
 ├─ tsconfig.json
 ├─ tsconfig.node.json
+├─ vercel.json
 └─ vite.config.ts
 
 ```

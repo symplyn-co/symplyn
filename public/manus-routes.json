@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-10-17T10:17:13.320Z",
+  "routes": [
+    {
+      "path": "/",
+      "title": "Web & Mobile App Development India | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/about",
+      "title": "Parv Mer, Flutter & Full-Stack Developer Rajkot | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services",
+      "title": "Web, App & Software Development Services | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/website-development",
+      "title": "Website Development Company Rajkot | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/mobile-app-development",
+      "title": "Flutter App Development India | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/ui-ux-design",
+      "title": "UI UX Design Services India | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/graphic-design-and-branding",
+      "title": "Graphic Design and Branding Services | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/erp-crm-software",
+      "title": "Custom ERP Software Development India | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/ai-powered-solutions",
+      "title": "AI Chatbot Development | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/website-maintenance-and-scaling",
+      "title": "Website Maintenance & Scaling | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/web-apps-and-admin-panels",
+      "title": "Web App Development Company India | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/services/landing-pages-and-ecommerce",
+      "title": "Landing Page Design & E-commerce | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work",
+      "title": "Flutter App Portfolio & Web Case Studies | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work/supermedia",
+      "title": "SuperMedia Case Study | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work/o3-greentech",
+      "title": "O3 Greentech Case Study | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work/ice-cream-mix",
+      "title": "Ice Cream Mix Case Study | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work/trackmate",
+      "title": "TrackMate Case Study | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work/linqdrop",
+      "title": "Linqdrop Case Study | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work/climateiq",
+      "title": "ClimateIQ Case Study | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/work/cartify",
+      "title": "Cartify Case Study | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/why-us",
+      "title": "Why Choose Symplyn for Digital Products | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/process",
+      "title": "Our Digital Product Process | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/faq",
+      "title": "FAQs About Symplyn IT Services | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/contact",
+      "title": "Hire a Freelance Developer in India | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/start-project",
+      "title": "Start a Project With Symplyn | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/terms-and-conditions",
+      "title": "Terms & Conditions | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/cookie-policy",
+      "title": "Cookie Policy | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/refund-policy",
+      "title": "Refund Policy | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/disclaimer",
+      "title": "Disclaimer | Symplyn",
+      "noindex": false
+    },
+    {
+      "path": "/offline",
+      "title": "Offline | Symplyn",
+      "noindex": true
+    }
+  ],
+  "patterns": [
+    "/services/:slug",
+    "/work/:slug"
+  ]
+}

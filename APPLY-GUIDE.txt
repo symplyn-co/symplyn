@@ -1,0 +1,3 @@
+Extract these files into your existing Symplyn project root and allow replacement of the matching files. Then run `npm run build`.
+
+Files: `src/App.tsx`, `src/AppShared.tsx`, and `src/polish.css`.

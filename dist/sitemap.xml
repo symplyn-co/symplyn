@@ -1,11 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://symplyn.in/</loc>
-    <lastmod>2026-04-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
+  <url><loc>https://symplyn.in/</loc></url>
+  <url><loc>https://symplyn.in/about</loc></url>
+  <url><loc>https://symplyn.in/services</loc></url>
+  <url><loc>https://symplyn.in/services/website-development</loc></url>
+  <url><loc>https://symplyn.in/services/mobile-app-development</loc></url>
+  <url><loc>https://symplyn.in/services/ui-ux-design</loc></url>
+  <url><loc>https://symplyn.in/services/graphic-design-and-branding</loc></url>
+  <url><loc>https://symplyn.in/services/erp-crm-software</loc></url>
+  <url><loc>https://symplyn.in/services/ai-powered-solutions</loc></url>
+  <url><loc>https://symplyn.in/services/website-maintenance-and-scaling</loc></url>
+  <url><loc>https://symplyn.in/services/web-apps-and-admin-panels</loc></url>
+  <url><loc>https://symplyn.in/services/landing-pages-and-ecommerce</loc></url>
+  <url><loc>https://symplyn.in/work</loc></url>
+  <url><loc>https://symplyn.in/work/supermedia</loc></url>
+  <url><loc>https://symplyn.in/work/o3-greentech</loc></url>
+  <url><loc>https://symplyn.in/work/ice-cream-mix</loc></url>
+  <url><loc>https://symplyn.in/work/trackmate</loc></url>
+  <url><loc>https://symplyn.in/work/linqdrop</loc></url>
+  <url><loc>https://symplyn.in/work/climateiq</loc></url>
+  <url><loc>https://symplyn.in/work/cartify</loc></url>
+  <url><loc>https://symplyn.in/why-us</loc></url>
+  <url><loc>https://symplyn.in/process</loc></url>
+  <url><loc>https://symplyn.in/faq</loc></url>
+  <url><loc>https://symplyn.in/contact</loc></url>
+  <url><loc>https://symplyn.in/start-project</loc></url>
+  <url><loc>https://symplyn.in/privacy-policy</loc></url>
+  <url><loc>https://symplyn.in/terms-and-conditions</loc></url>
+  <url><loc>https://symplyn.in/cookie-policy</loc></url>
+  <url><loc>https://symplyn.in/refund-policy</loc></url>
+  <url><loc>https://symplyn.in/disclaimer</loc></url>
 </urlset>

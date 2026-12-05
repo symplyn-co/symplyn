@@ -1,59 +1,151 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Essential configuration -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Website Development, Ecommerce & Mobile App Solutions | Symplyn</title>
+    <meta name="theme-color" content="#0b0a1f" />
 
-    <meta name="description" content="Symplyn builds websites, ecommerce stores, web apps, admin panels, and mobile applications for businesses and brands. Clean code, honest timelines, and real results." />
-    <meta name="keywords" content="website development, ecommerce website, admin panel development, mobile app development, SEO services, payment gateway integration, business website developer, Rajkot web developer" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://symplyn.in/" />
+    <!-- Favicons and website identity -->
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
-    <meta property="og:title" content="Symplyn - Website Development & Ecommerce Solutions" />
-    <meta property="og:description" content="Professional websites, ecommerce stores, admin panels, and mobile app solutions for businesses." />
-    <meta property="og:image" content="https://symplyn.in/assets/favicon.png" />
-    <meta property="og:url" content="https://symplyn.in/" />
-    <meta property="og:type" content="website" />
-
+    <!-- Font performance optimization -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
 
-    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="https://fonts.gstatic.com/s/syne/v24/8vIS7w4qzmVxsWxjBZRjr0FKM_3fvg6gTY_9CQ.woff2"
+      crossorigin
+    />
 
-    <!--
-      Critical inline styles: applied before any stylesheet or JS parses,
-      so the very first paint already matches the app background. This
-      removes the white-flash that would otherwise show for a frame while
-      index.css and React are still loading.
-    -->
-    <style>
-      html, body { background: #f4f6ff; }
-      #root { min-height: 100vh; }
-      #initial-loader {
-        position: fixed; inset: 0; z-index: 9999;
-        display: flex; align-items: center; justify-content: center;
-        background: #f4f6ff;
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU79TR_V.woff2"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- SYMPLYN_META_START -->
+
+    <!-- Primary SEO -->
+    <title>Web &amp; App Development Agency in India | Symplyn</title>
+
+    <meta
+      name="description"
+      content="Symplyn is a web and app development agency in Rajkot, India, offering custom websites, Flutter apps, UI/UX design, software and AI solutions worldwide."
+    />
+
+    <link rel="canonical" href="https://symplyn.in/" />
+
+    <!-- Search engine indexing -->
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+
+    <!-- Open Graph / Social media SEO -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Symplyn" />
+    <meta property="og:locale" content="en_IN" />
+
+    <meta
+      property="og:title"
+      content="Web &amp; App Development Agency in India | Symplyn"
+    />
+
+    <meta
+      property="og:description"
+      content="Symplyn is a web and app development agency in Rajkot, India, offering custom websites, Flutter apps, UI/UX design, software and AI solutions worldwide."
+    />
+
+    <meta property="og:url" content="https://symplyn.in/" />
+
+    <meta
+      property="og:image"
+      content="https://symplyn.in/social/home.jpg"
+    />
+
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta
+      property="og:image:alt"
+      content="Symplyn social preview: Web &amp; App Development Agency in India | Symplyn"
+    />
+
+    <!-- Twitter / X sharing metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta
+      name="twitter:title"
+      content="Web &amp; App Development Agency in India | Symplyn"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Symplyn is a web and app development agency in Rajkot, India, offering custom websites, Flutter apps, UI/UX design, software and AI solutions worldwide."
+    />
+
+    <meta
+      name="twitter:image"
+      content="https://symplyn.in/social/home.jpg"
+    />
+
+    <!-- Organization structured data -->
+    <script id="symplyn-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://symplyn.in/#organization",
+        "name": "Symplyn",
+        "url": "https://symplyn.in/",
+        "logo": "https://symplyn.in/logo-128.png",
+        "description": "Web development, mobile app development, UI/UX design, branding, custom software and AI solutions.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rajkot",
+          "addressRegion": "Gujarat",
+          "addressCountry": "IN"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Rajkot"
+          },
+          {
+            "@type": "State",
+            "name": "Gujarat"
+          },
+          {
+            "@type": "Country",
+            "name": "India"
+          },
+          {
+            "@type": "Place",
+            "name": "Worldwide"
+          }
+        ]
       }
-      #initial-loader .il-logo {
-        font-family: 'Syne', sans-serif; font-size: 2.4rem; font-weight: 800;
-        letter-spacing: -1px;
-        background: linear-gradient(135deg, #5b5ef4 0%, #7c3aed 100%);
-        -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-        background-clip: text;
-        opacity: 0.9;
-      }
-    </style>
+    </script>
+
+    <!-- SYMPLYN_META_END -->
   </head>
+
   <body>
-    <!--
-      Static pre-hydration loader: guarantees something on-brand is visible
-      the instant HTML paints, even before React has mounted. React's own
-      <Preloader> (src/components/layout/Preloader.tsx) takes over as soon
-      as it mounts and removes this node.
-    -->
-    <div id="initial-loader"><span class="il-logo">SYMPLYN</span></div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
